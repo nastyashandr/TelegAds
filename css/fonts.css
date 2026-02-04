@@ -1,0 +1,79 @@
+/* Helvetica Neue Cyr Thin (100) */
+@font-face {
+  font-family: 'Helvetica Neue Cyr';
+  src: url('../fonts/helveticaneuecyr-thin.woff2') format('woff2'),
+    url('../fonts/helveticaneuecyr-thin.woff') format('woff');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Helvetica Neue Cyr UltraLight (200) */
+@font-face {
+  font-family: 'Helvetica Neue Cyr';
+  src: url('../fonts/helveticaneuecyr-ultralight3.woff2') format('woff2'),
+    url('../fonts/helveticaneuecyr-ultralight3.woff') format('woff');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Helvetica Neue Cyr Light (300) */
+@font-face {
+  font-family: 'Helvetica Neue Cyr';
+  src: url('../fonts/helveticaneuecyr-light.woff2') format('woff2'),
+    url('../fonts/helveticaneuecyr-light.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Helvetica Neue Cyr Roman (400 - обычный) */
+@font-face {
+  font-family: 'Helvetica Neue Cyr';
+  src: url('../fonts/helveticaneuecyr-roman.woff2') format('woff2'),
+    url('../fonts/helveticaneuecyr-roman.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Helvetica Neue Cyr Medium (500) */
+@font-face {
+  font-family: 'Helvetica Neue Cyr';
+  src: url('../fonts/helveticaneuecyr-medium1.woff2') format('woff2'),
+    url('../fonts/helveticaneuecyr-medium1.woff') format('woff');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Helvetica Neue Cyr Bold (700) */
+@font-face {
+  font-family: 'Helvetica Neue Cyr';
+  src: url('../fonts/helveticaneuecyr-bold.woff2') format('woff2'),
+    url('../fonts/helveticaneuecyr-bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Helvetica Neue Cyr Heavy (800) */
+@font-face {
+  font-family: 'Helvetica Neue Cyr';
+  src: url('../fonts/helveticaneuecyr-heavy.woff2') format('woff2'),
+    url('../fonts/helveticaneuecyr-heavy.woff') format('woff');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Helvetica Neue Cyr Black (900) */
+@font-face {
+  font-family: 'Helvetica Neue Cyr';
+  src: url('../fonts/helveticaneuecyr-black.woff2') format('woff2'),
+    url('../fonts/helveticaneuecyr-black.woff') format('woff');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
