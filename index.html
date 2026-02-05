@@ -9,6 +9,7 @@
     <title>Telegads</title>
   </head>
   <body>
+    <div class="overlay"></div>
     <div class="wrapper">
       <header class="header">
         <div class="container">
@@ -16,55 +17,63 @@
             <div class="header__logo logo">
               <img src="images/logo.svg" alt="" />
             </div>
-            <div class="language-selector">
-              <button class="language-selector__current">
-                <span class="language-selector__text">RU</span>
-                <svg
-                  class="language-selector__arrow"
-                  width="7"
-                  height="6"
-                  viewBox="0 0 7 6"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path
-                    d="M3.03109 5.25L9.35807e-07 -9.41288e-08L6.06218 4.35844e-07L3.03109 5.25Z"
-                    fill="#650DF0"
-                  />
-                </svg>
-              </button>
-              <div class="language-selector__dropdown">
-                <a href="?lang=ru" class="language-selector__option active">
+            <div class="header__adaptive">
+              <div class="language-selector">
+                <button class="language-selector__current">
                   <span class="language-selector__text">RU</span>
-                </a>
-                <a href="?lang=en" class="language-selector__option">
-                  <span class="language-selector__text">ENG</span>
-                </a>
+                  <svg
+                    class="language-selector__arrow"
+                    width="7"
+                    height="6"
+                    viewBox="0 0 7 6"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M3.03109 5.25L9.35807e-07 -9.41288e-08L6.06218 4.35844e-07L3.03109 5.25Z"
+                      fill="#650DF0"
+                    />
+                  </svg>
+                </button>
+                <div class="language-selector__dropdown">
+                  <a href="?lang=ru" class="language-selector__option active">
+                    <span class="language-selector__text">RU</span>
+                  </a>
+                  <a href="?lang=en" class="language-selector__option">
+                    <span class="language-selector__text">ENG</span>
+                  </a>
+                </div>
+              </div>
+              <nav class="header__nav">
+                <ul class="header__nav-list">
+                  <li class="header__nav-item">
+                    <a href="#about">О нас</a>
+                    <div class="header__nav-line"></div>
+                  </li>
+                  <li class="header__nav-item">
+                    <a href="#brands">Преимущества</a>
+                    <div class="header__nav-line"></div>
+                  </li>
+                  <li class="header__nav-item">
+                    <a href="#">Сервисы</a>
+                    <div class="header__nav-line"></div>
+                  </li>
+                  <li class="header__nav-item">
+                    <a href="#question">Контакты</a>
+                  </li>
+                </ul>
+              </nav>
+              <div class="header__user">
+                <a href="#" class="header__user-btn">Вход</a>
+                /
+                <a href="#" class="header__user-btn header__user-btn--reg"
+                  >Регистрация</a
+                >
               </div>
             </div>
-            <nav class="header__nav">
-              <ul class="header__nav-list">
-                <li class="header__nav-item">
-                  <a href="#about">О нас</a>
-                </li>
-                <li class="header__nav-item">
-                  <a href="#brands">Преимущества</a>
-                </li>
-                <li class="header__nav-item">
-                  <a href="#">Сервисы</a>
-                </li>
-                <li class="header__nav-item">
-                  <a href="#question">Контакты</a>
-                </li>
-              </ul>
-            </nav>
-            <div class="header__user">
-              <a href="#" class="header__user-btn">Вход</a>
-              /
-              <a href="#" class="header__user-btn header__user-btn--reg"
-                >Регистрация</a
-              >
-            </div>
+            <a class="burger" href="#">
+              <span></span>
+            </a>
           </div>
         </div>
       </header>
@@ -226,7 +235,9 @@
                 </div>
               </li>
               <li class="process__item process__item--fill">
-                <div class="process__container container">
+                <div
+                  class="process__container process__container--fill container"
+                >
                   <div class="process__info">
                     <p class="process__paragraph">
                       Выберите подходящие каналы <br />в каталоге
@@ -304,22 +315,11 @@
               <ul class="work__list">
                 <li class="work__item">
                   <div class="work__circle-content">
-                    <svg
+                    <img
                       class="work__circle-svg"
-                      width="384"
-                      height="384"
-                      viewBox="0 0 384 384"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <circle
-                        cx="192"
-                        cy="192"
-                        r="191.5"
-                        stroke="#7044CC"
-                        stroke-dasharray="2 2"
-                      />
-                    </svg>
+                      src="images/circle.svg"
+                      alt=""
+                    />
                     <div class="work__circle-text">
                       <h4 class="work__circle-title">Рекламодателям</h4>
                       <svg
@@ -345,22 +345,12 @@
                 </li>
                 <li class="work__item">
                   <div class="work__circle-content">
-                    <svg
+                    <img
                       class="work__circle-svg"
-                      width="384"
-                      height="384"
-                      viewBox="0 0 384 384"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <circle
-                        cx="192"
-                        cy="192"
-                        r="191.5"
-                        stroke="#7044CC"
-                        stroke-dasharray="2 2"
-                      />
-                    </svg>
+                      src="images/circle.svg"
+                      alt=""
+                    />
+
                     <div class="work__circle-text">
                       <h4 class="work__circle-title">Администраторам</h4>
                       <svg
@@ -386,22 +376,12 @@
                 </li>
                 <li class="work__item">
                   <div class="work__circle-content">
-                    <svg
+                    <img
                       class="work__circle-svg"
-                      width="384"
-                      height="384"
-                      viewBox="0 0 384 384"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <circle
-                        cx="192"
-                        cy="192"
-                        r="191.5"
-                        stroke="#7044CC"
-                        stroke-dasharray="2 2"
-                      />
-                    </svg>
+                      src="images/circle.svg"
+                      alt=""
+                    />
+
                     <div class="work__circle-text">
                       <h4 class="work__circle-title">Агентствам</h4>
                       <svg
@@ -573,5 +553,4 @@
   </body>
   <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
   <script src="main.js"></script>
-
 </html>

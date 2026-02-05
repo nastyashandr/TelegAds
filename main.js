@@ -12,4 +12,15 @@ $(function () {
       }
     }
   });
+
+  $(".burger, .overlay, .header__adaptive a").on("click", function (e) {
+    e.preventDefault();
+    $(".header__adaptive").toggleClass("header__adaptive--open");
+    $(".overlay").toggleClass("overlay--show");
+  });
+
+  $(".footer__nav-title").on("click", function (e) {
+    $(this).toggleClass("active");
+    $(this).next().slideToggle();
+  });
 });
